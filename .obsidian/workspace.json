@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "b070d5ee48dc1e47",
+    "type": "split",
+    "children": [
+      {
+        "id": "3bcac73c4f277326",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "87693fe9ed8b7be8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "规则/宇宙.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "宇宙"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f16daee22ae55cfb",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a07ec36eddf6f1e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0de8802e291e9b11",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "5779f2f13289425b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "177d570045263a3a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a16c6365ac1ac7ee",
+    "type": "split",
+    "children": [
+      {
+        "id": "3f45139e66031103",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7fc958c5342f9bdf",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "规则/宇宙.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "宇宙 的反向链接列表"
+            }
+          },
+          {
+            "id": "c530c517d2ee3e7d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "规则/宇宙.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "宇宙 的出链列表"
+            }
+          },
+          {
+            "id": "e03e78bb682229bc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "c638922af4848add",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "a5bd8be1192eabcc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "规则/宇宙.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "宇宙 的大纲"
+            }
+          },
+          {
+            "id": "954b84e89ba60e6e",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "87693fe9ed8b7be8",
+  "lastOpenFiles": [
+    "势力/修仙者联盟.md",
+    "势力/御灵帝国.md",
+    "力量/御灵使.md",
+    "力量/武者.md",
+    "力量/巫师.md",
+    "力量/超能者.md",
+    "规则/宇宙.md",
+    "规则/三大不可知.md",
+    "名句/人类的认知能力,可以超越一切物理极限.md",
+    "名句",
+    "力量/修仙者.md",
+    "十二神",
+    "奇物",
+    "力量",
+    "种族",
+    "势力",
+    "规则",
+    "欢迎.md",
+    "未命名.base"
+  ]
+}
