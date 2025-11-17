@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "规则/宇宙.md",
+                "file": "种族/低等人族.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "宇宙"
+              "title": "低等人族"
             }
           }
         ]
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "规则/宇宙.md",
+                "file": "种族/低等人族.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "宇宙 的大纲"
+              "title": "低等人族 的大纲"
             }
           },
           {
@@ -180,7 +180,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 316.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -194,19 +194,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "87693fe9ed8b7be8",
+  "active": "954b84e89ba60e6e",
   "lastOpenFiles": [
-    "势力/修仙者联盟.md",
     "势力/御灵帝国.md",
-    "力量/御灵使.md",
-    "力量/武者.md",
-    "力量/巫师.md",
+    "种族/低等人族.md",
+    "势力/修仙者联盟.md",
     "力量/超能者.md",
+    "力量/巫师.md",
+    "力量/武者.md",
+    "力量/修仙者.md",
+    "力量/御灵使.md",
     "规则/宇宙.md",
     "规则/三大不可知.md",
     "名句/人类的认知能力,可以超越一切物理极限.md",
     "名句",
-    "力量/修仙者.md",
     "十二神",
     "奇物",
     "力量",
